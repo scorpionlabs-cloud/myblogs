@@ -1,12 +1,5 @@
 [
   {
-    "title": "Building a Cinematic AI Assistant with macOS",
-    "url": "iPhone",
-    "date": "",
-    "summary": "",
-    "tags": []
-  },
-  {
     "title": "Enterprise RAG Platform",
     "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_enterprise-rag-platform-built-a-production-grade-activity-7455278007595941888--MSc?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
     "date": "",
@@ -23,6 +16,132 @@
   {
     "title": "System Design: Using PAF + MCP to Orchestrate OCI Bastion Tunnels",
     "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_system-design-using-paf-mcp-to-orchestrate-activity-7450071131778347008-OlpL?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
+  },
+  {
+    "title": "AI-Powered Architecture Diagrams with Oracle Private Agent Factory on OCI",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_ai-powered-architecture-diagrams-with-activity-7448570835155574784-zDZR?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
+  },
+  {
+    "title": "Autonomous Remediation with Oracle Private Agent Factory",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_autonomous-remediation-with-oracle-private-activity-7448015534018801664-VIaI?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
+  },
+  {
+    "title": "Building an IoT Control Plane",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_building-an-iot-control-plane-most-iot-systems-activity-7447675150336131072-_X1V?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
+  },
+  {
+    "title": "K8s Cost Calculator",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_kubernetes-oci-finops-activity-7442417755171237888-q7v2?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
+  },
+  {
+    "title": "tfctl — A Prototype for Governed Infrastructure on OCI",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_tfctl-a-prototype-for-governed-infrastructure-activity-7441336106450694144-yO6B?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
+  },
+  {
+    "title": "Experiment: Building a Multi-Cluster Kubernetes Gateway for OKE",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_experiment-building-a-multi-cluster-kubernetes-activity-7437883486616629249-SBvs?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
+  },
+  {
+    "title": "Why I Built a 3-Year Python Learning Platform for Teenagers",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_why-i-built-a-3-year-python-learning-platform-activity-7426956559458582528-cMvo?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
+  },
+  {
+    "title": "Built a Local AI-Driven SOC using Qwen3-Coder",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_cybersecurity-aisoc-securityoperations-activity-7421774334815387649-JYW4?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
+  },
+  {
+    "title": "How Running Claude Code Locally Helps Me Ship Faster",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_ai-localai-devtools-activity-7421174352928288768-Kyq7?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
+  },
+  {
+    "title": "Can OCI Traffic Manager + API Gateway Function as a CDN?",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_activity-7418231238328516608-4yQK?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
+  },
+  {
+    "title": "Just started exploring OpenCode Agent — quick thoughts",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_activity-7417592233828384768-vKd3?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
+  },
+  {
+    "title": "Introducing oci-sa — a Solution Architect CLI for OCI",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_introducing-oci-sa-a-solution-architect-activity-7416042119582142464-ljFt?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
+  },
+  {
+    "title": "OCI Experience Lab - A public OCI learning portal",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_oci-experience-lab-a-public-oci-learning-activity-7415320850230398976-CBNF?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
+  },
+  {
+    "title": "Building a Self-Service Cloud Platform on OCI — With Approval & Governance Built-In",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_oci-oraclecloud-devops-activity-7414572782786777088-03ht?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
+  },
+  {
+    "title": "Designing Multi-Cloud Analytics — Using Databricks Community Edition + Delta Lake",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_databricks-deltalake-dataengineering-activity-7412100608570241024-0rWG?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
+  },
+  {
+    "title": "A kinder digital idea for seniors in Singapore",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_a-kinder-digital-idea-for-seniors-in-singapore-activity-7411280235192745984-l1uJ?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
+  },
+  {
+    "title": "NodePulse — A Disk-First Monitoring Layer for OCI & Hybrid Cloud Teams",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_oraclecloud-oci-aceprogram-activity-7410263704153423872-5AKD?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
+  },
+  {
+    "title": "Building a Programmable Landing Zone Engine for Oracle Cloud — in Go",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_building-a-programmable-landing-zone-engine-activity-7409665783515250688-pRcu?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
     "date": "",
     "summary": "",
     "tags": []

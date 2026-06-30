@@ -1,4 +1,5 @@
-title,url,date,summary,tags
-My First LinkedIn Article,https://www.linkedin.com/pulse/my-first-linkedin-article,2026-06-01,A short summary of the article,"architecture,cloud,leadership"
-Designing for Scale,https://www.linkedin.com/pulse/designing-for-scale,2026-05-18,Notes on scalable platform design,"distributed-systems,design"
-What Good Architecture Reviews Look Like,https://www.linkedin.com/pulse/architecture-reviews,2026-04-30,A practical article on review structure and decision quality,"architecture,process,engineering"
+title,url
+Building a Cinematic AI Assistant with macOS, iPhone, and OCI,https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_building-a-cinematic-ai-assistant-with-macos-activity-7458788574428254208-26z7?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U"
+Enterprise RAG Platform,https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_enterprise-rag-platform-built-a-production-grade-activity-7455278007595941888--MSc?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U"
+OCI Limits Reporter,https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_oci-limits-reporter-a-lightweight-go-activity-7453033782825111552-op0G?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U"
+System Design: Using PAF + MCP to Orchestrate OCI Bastion Tunnels,https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_system-design-using-paf-mcp-to-orchestrate-activity-7450071131778347008-OlpL?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U"

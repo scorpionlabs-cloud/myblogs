@@ -1,34 +1,30 @@
 [
   {
-    "title": "My First LinkedIn Article",
-    "url": "https://www.linkedin.com/pulse/my-first-linkedin-article",
-    "date": "2026-06-01",
-    "summary": "A short summary of the article",
-    "tags": [
-      "architecture",
-      "cloud",
-      "leadership"
-    ]
+    "title": "Building a Cinematic AI Assistant with macOS",
+    "url": "iPhone",
+    "date": "",
+    "summary": "",
+    "tags": []
   },
   {
-    "title": "Designing for Scale",
-    "url": "https://www.linkedin.com/pulse/designing-for-scale",
-    "date": "2026-05-18",
-    "summary": "Notes on scalable platform design",
-    "tags": [
-      "distributed-systems",
-      "design"
-    ]
+    "title": "Enterprise RAG Platform",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_enterprise-rag-platform-built-a-production-grade-activity-7455278007595941888--MSc?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
   },
   {
-    "title": "What Good Architecture Reviews Look Like",
-    "url": "https://www.linkedin.com/pulse/architecture-reviews",
-    "date": "2026-04-30",
-    "summary": "A practical article on review structure and decision quality",
-    "tags": [
-      "architecture",
-      "process",
-      "engineering"
-    ]
+    "title": "OCI Limits Reporter",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_oci-limits-reporter-a-lightweight-go-activity-7453033782825111552-op0G?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
+  },
+  {
+    "title": "System Design: Using PAF + MCP to Orchestrate OCI Bastion Tunnels",
+    "url": "https://www.linkedin.com/posts/vijayanathan-gunusekara-60bb93a7_system-design-using-paf-mcp-to-orchestrate-activity-7450071131778347008-OlpL?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbHJKsBPOz8mU_W3wkRfY2Sg8QP7gGhc5U\"",
+    "date": "",
+    "summary": "",
+    "tags": []
   }
 ]

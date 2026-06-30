@@ -1,0 +1,34 @@
+[
+  {
+    "title": "My First LinkedIn Article",
+    "url": "https://www.linkedin.com/pulse/my-first-linkedin-article",
+    "date": "2026-06-01",
+    "summary": "A short summary of the article",
+    "tags": [
+      "architecture",
+      "cloud",
+      "leadership"
+    ]
+  },
+  {
+    "title": "Designing for Scale",
+    "url": "https://www.linkedin.com/pulse/designing-for-scale",
+    "date": "2026-05-18",
+    "summary": "Notes on scalable platform design",
+    "tags": [
+      "distributed-systems",
+      "design"
+    ]
+  },
+  {
+    "title": "What Good Architecture Reviews Look Like",
+    "url": "https://www.linkedin.com/pulse/architecture-reviews",
+    "date": "2026-04-30",
+    "summary": "A practical article on review structure and decision quality",
+    "tags": [
+      "architecture",
+      "process",
+      "engineering"
+    ]
+  }
+]
